@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.hollowhouse.game'
+    compileSdk 36
+    defaultConfig { applicationId 'com.hollowhouse.game'; minSdk 26; targetSdk 36; versionCode 1; versionName '1.0' }
+    signingConfigs { release { storeFile file('upload.jks'); storePassword UPLOAD_PASSWORD; keyAlias 'upload'; keyPassword UPLOAD_PASSWORD } }
+    buildTypes { release { signingConfig signingConfigs.release } }
+}
